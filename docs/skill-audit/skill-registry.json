@@ -79,7 +79,7 @@
     "copyPolicy": "Only reusable definitions may enter a portable .codex template; project-specific definitions remain repository-local until generalized and re-audited."
   },
   "sourceHashes": {
-    "AGENTS.md": "a1bd05f38d8602a5c67dcfbf3628c811a4c0de33004fdf553afadf4b5c614f5d",
+    "AGENTS.md": "b4075d33b3a758c54f9cf1fb45119407abe1a0b48f61f61aa85f60722bb21063",
     "QUALITY.md": "95f9aa2ba5dd7f67057864d52321e5716acb46b166bc74c12b154ec271bb3596",
     ".agents/skills/skill-registry-conflict-auditor/SKILL.md": "d6f2b361236bc7ec6bf371d07b74350cdf5424ce3f9a2f5a432f0a5d2399faa3",
     ".agents/skills/execution-profile-router/SKILL.md": "dfd2fc367bb9ab856e9482d3088690795ee1805b7c84ad462281b2350ca2f62b",

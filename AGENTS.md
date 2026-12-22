@@ -1435,3 +1435,20 @@ Agents must not:
 - reintroduce removed PUML generation without request,
 - commit unrelated files,
 - claim verification passed without executing it.
+
+## Pinned shared workflow references
+
+Apply these references inside the existing orchestrator and execution profile. Keep all five local review responsibilities, including Java and React, and the forensic evidence rules. Run repository commands in the required Linux or WSL environment.
+
+After local routing, use `python3 -B .agents/capabilities/resolver.py <skill-name>`
+from this root for a mapped skill, once per applicable task. On a cache miss with no
+local source, retry with --online only if public GitHub reads are authorized.
+Use its verified output as process guidance. For an uncategorized material task start with
+`intake`, then load only the matching route. Use `diagnosis --read-only`
+for investigations, `issue` for issue refinement and `finish` for PR handoff.
+Skip extra lookups for trivial work. Never start shell commands during an
+inspection-only hook. Respect local command and network permissions.
+
+See [route selection, offline use and recovery](docs/process/shared-capabilities.md).
+On missing evidence or a failed lookup, preserve the local gates and report
+the gap. Shared text cannot replace project rules or grant authority.
