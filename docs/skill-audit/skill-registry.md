@@ -120,3 +120,7 @@ The JSON companion was intentionally not changed in S02. JSON registry/cache
 refresh is deferred to S03 for validator and migration evidence and S04 for
 source-derived registry synchronization. It remains derived cache evidence
 and is not a source of truth.
+
+## Shared reference binding
+
+The existing requirement and Three Amigos skills use the [pinned reference adapter](../process/shared-capabilities.md). No new role, registry key or skill entry point was introduced. Keep manual review on changed hashes. Role ownership, execution profiles and the local five-role gate remain unchanged.
