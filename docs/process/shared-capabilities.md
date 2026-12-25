@@ -28,7 +28,7 @@ python3 -B .agents/capabilities/resolver.py --active
 | Unknown report, defect or proposed change | intake, defect, feature |
 | Requirements, issue detail or examples | requirements, issue, specification |
 | Review and escalation | review, five-amigos only after local selection |
-| Diagnostic handoff | diagnosis with --read-only, which includes defect assessment |
+| Diagnostic handoff | [Root Cause Analysis](../../.agents/skills/root-cause-analysis/SKILL.md) applies the local stop gate to diagnosis with --read-only, which includes defect assessment |
 | Coverage or changed evidence | verification, trace |
 | Design, work selection or process record | architecture, planning, transitions, documentation |
 | Resource constraints or verified feedback | budget, learning |
