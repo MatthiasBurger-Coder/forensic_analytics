@@ -5,6 +5,7 @@
     "execution-profile-router": "intake",
     "workflow-executor": "transitions",
     "requirement-engineering": "requirements",
+    "root-cause-analysis": "diagnosis",
     "quality-gate": "verification",
     "git-branch-strategy": "start",
     "git-commit-preparation": "commit",

@@ -10,6 +10,12 @@ Root `AGENTS.md` remains authoritative for mandatory behavior. `QUALITY.md` rema
 - `workflow create`
 - `workflow execute`
 
+## Incident diagnosis
+
+The existing orchestrator uses [Root Cause Analysis](../../.agents/skills/root-cause-analysis/SKILL.md)
+for read-only diagnosis and blocker disposition before repair. Repair authority
+stays with the active workflow.
+
 ## Process Commands
 
 | Command | Process strand | Owner | Output | Forbidden scope |
