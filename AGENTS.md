@@ -1438,6 +1438,13 @@ Agents must not:
 
 ## Pinned shared workflow references
 
+For an authorized incident-to-PR assignment, select
+`python3 -B .agents/capabilities/resolver.py ac.rca-to-pull-request --read-only`
+after local routing. Use the [CG repair profile](https://github.com/MatthiasBurger-Coder/Cognitive-Gateway/blob/2bbe67e1e4bba4d99b78a78b9bcf6db5ae6317ec/.agents/skills/rca-three-amigos-resolution/SKILL.md)
+alongside the local forensic review and publication rules.
+Keep diagnosis-only requests on the existing read-only path. The shared
+route ends at PR handoff and grants no publication or merge authority.
+
 Apply these references inside the existing orchestrator and execution profile. Keep all five local review responsibilities, including Java and React, and the forensic evidence rules. Run repository commands in the required Linux or WSL environment.
 
 After local routing, use `python3 -B .agents/capabilities/resolver.py <skill-name>`
